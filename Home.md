@@ -1,1 +1,2 @@
-Welcome to the MyFramework wiki!
+フレームワークで、共有で使用する方法を説明。  
+1.SWIFTUIでライブラリを作成
